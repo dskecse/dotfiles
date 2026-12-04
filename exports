@@ -50,7 +50,8 @@ export PATH="$PATH:$HOMEBREW_PREFIX/opt/postgresql@19/bin"
 
 # `brew --prefix formula` is slow
 export RUBY_CONFIGURE_OPTS
-# openssl which is openssl@3 only for Ruby 3.1+
+# openssl@3 only for Ruby 3.1+
+# openssl which is openssl@4 only for Ruby 4.0+
 # Ruby 3.3+ now uses Ruby-based reline instead of ext/readline
 # jemalloc is useful to limit Ruby memory usage
 RUBY_CONFIGURE_OPTS="--with-openssl-dir=$HOMEBREW_PREFIX/opt/openssl"
