@@ -58,7 +58,7 @@ RUBY_CONFIGURE_OPTS="--with-openssl-dir=$HOMEBREW_PREFIX/opt/openssl"
 RUBY_CONFIGURE_OPTS="${RUBY_CONFIGURE_OPTS} --with-opt-dir=$HOMEBREW_PREFIX/opt/jemalloc --with-jemalloc"
 
 export GPG_TTY=$TTY
-eval "$(keychain --eval --quiet --immediate id_ed25519)"
+eval "$(keychain --eval --quiet --immediate id_ecdsa)"
 
 unset DOCKER_TLS_VERIFY
 unset DOCKER_CERT_PATH
