@@ -1,7 +1,7 @@
 [user]
   name = "Dennis Dashkevich"
   email = "dskecse@gmail.com"
-  signingkey = 4EE23CDEF4B8E76B
+  signingkey = 178A3F1FC7BEED73
 [core]
   editor = nvim
   autocrlf = input
